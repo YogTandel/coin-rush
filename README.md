@@ -195,8 +195,8 @@ Suggestions, bug reports and improvements are welcome.
 
 ## Credits
 All third-party assets are **CC0 (public domain)** unless noted. Credit isn't required for CC0 assets, but it's given here.
-- **3D models:** [Kenney](https://www.kenney.nl) (Mini Characters, Mini Dungeon, Cube Pets, Nature Kit, Platformer Kit), via OpenGameArt.org.
-- **Hero portraits:** from Kenney's Mini Characters pack.
+- **3D models:** [Kenney](https://www.kenney.nl) (Mini Characters, Mini Dungeon, Cube Pets, Nature Kit, Platformer Kit), via OpenGameArt.org. Agent Grey's rhino head is a custom mesh made for this project.
+- **Hero portraits:** from Kenney's Mini Characters pack. Agent Grey's rhino portrait is made for this project.
 - **Music:** Juhani Junkala (CC0, OpenGameArt.org). License note: `Assets/_Project/Audio/Music/`.
 - **Sound effects:** Juhani Junkala, *The Essential Retro Video Game Sound Effects Collection*; Kenney, *Interface Sounds*. License notes: `Assets/_Project/Audio/SFX/`.
 - **Fonts:** Fredoka and Inter (Google Fonts, SIL Open Font License 1.1; licences in `Assets/_Project/Art/Fonts/`). LiberationSans from TextMesh Pro is kept as a fallback.
